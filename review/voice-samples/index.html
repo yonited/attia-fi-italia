@@ -11,14 +11,14 @@
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
 <style>
 *,*::before,*::after{box-sizing:border-box}
-:root{--bg:#141210;--card:#1d1a17;--ink:#f2ece2;--muted:#a79c8e;--line:#2e2823;--accent:#e2a273;--soft:#2a211a}
+:root{--bg:#141210;--card:#1d1a17;--ink:#f2ece2;--muted:#a79c8e;--line:#2e2823;--accent:#e2a273;--soft:#2a211a;--ok:#7fae8b}
 html,body{margin:0}
 body{background:var(--bg);color:var(--ink);font-family:'IBM Plex Sans Arabic','Segoe UI',Tahoma,sans-serif;font-size:15px;line-height:1.75}
 a{color:var(--accent);text-decoration:none}
 main{max-width:640px;margin:0 auto;padding:22px 14px 48px}
 h1{font-family:'Noto Naskh Arabic',serif;font-size:27px;line-height:1.35;margin:0 0 4px;font-weight:700}
 .sub{color:var(--muted);font-size:14px;margin:0 0 16px}
-.facts{display:flex;flex-wrap:wrap;gap:7px;margin:0 0 16px}
+.facts{display:flex;flex-wrap:wrap;gap:7px;margin:0 0 14px}
 .fact{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:5px 10px;font-size:12.5px;color:var(--muted)}
 .fact b{color:var(--ink)}
 .legend{font-size:12.5px;color:var(--muted);border-inline-start:3px solid var(--line);padding-inline-start:10px;margin:0 0 20px;line-height:1.8}
@@ -26,9 +26,14 @@ h1{font-family:'Noto Naskh Arabic',serif;font-size:27px;line-height:1.35;margin:
 .head{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin:0 0 8px}
 .name{font-size:17px;font-weight:700}
 .voice{font-size:12px;color:var(--accent);background:var(--soft);border-radius:999px;padding:2px 10px;white-space:nowrap}
-audio{display:block;width:100%;margin:0 0 8px}
+audio{display:block;width:100%;margin:0 0 10px}
+.line{font-family:'Noto Naskh Arabic',serif;font-size:15.5px;line-height:1.9;color:var(--ink);background:var(--soft);border-radius:10px;padding:8px 12px;margin:0 0 8px}
+.line::before{content:"« ";color:var(--muted)}
+.line::after{content:" »";color:var(--muted)}
 .note{font-size:13.5px;color:var(--muted);line-height:1.8;margin:0}
-.dl{font-size:12px;color:var(--muted);border:1px solid var(--line);border-radius:8px;padding:3px 9px;display:inline-block;margin-top:8px}
+.foot{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:9px;flex-wrap:wrap}
+.levels{font-size:11.5px;color:var(--ok);border:1px solid var(--line);border-radius:8px;padding:2px 8px;direction:ltr;unicode-bidi:isolate}
+.dl{font-size:12px;color:var(--muted);border:1px solid var(--line);border-radius:8px;padding:3px 9px;display:inline-block}
 footer{color:var(--muted);font-size:12.5px;text-align:center;padding:22px 0 6px;border-top:1px solid var(--line)}
 </style>
 </head>
@@ -36,50 +41,70 @@ footer{color:var(--muted);font-size:12.5px;text-align:center;padding:22px 0 6px;
 <main>
 <h1>عينات الأصوات — الحلقة الأولى</h1>
 <p class="sub">عيّنة لكل شخصية بصوتها وتعليمات أدائها، قبل توليد الحوار كامل.</p>
-<div class="facts"><div class="fact"><b>٧</b> عينة</div><div class="fact">المراجعة قبل توليد <b>١٦٢</b> سطر</div></div>
-<p class="legend">اسم الصوت هو اللي في مانيفست الأصوات. اسمع العينة، ولو الأداء أو الصوت مش مظبوط اكتب ملاحظتك على الشخصية.</p>
-
+<div class="facts"><div class="fact"><b>٧</b> عينة</div><div class="fact">مستوى موحّد: <b>−16 LUFS</b></div><div class="fact">ذروة حقيقية تحت <b>−1 dBTP</b></div></div>
+<p class="legend">اسم الصوت هو اللي في مانيفست الأصوات. اسمع العينة، ولو الأداء أو الصوت مش مظبوط اكتب ملاحظتك على الشخصية. كل العينات متظبطة على مستوى حوار واحد، وده قياس فعلي لكل ملف على حدة. المقيس: من −16.4 لـ −15.6 LUFS، والذروة الحقيقية من −3.0 لـ −1.4 dBTP.</p>
 <div class="card">
-<div class="head"><div class="name">عطية (طفل ١١ سنة)</div><div class="voice">Achird + رفع طبقة الصوت</div></div>
+<div class="head"><div class="name">عطية (طفل ١١ سنة)</div><div class="voice">Puck</div></div>
 <audio controls preload="none" src="01-attia-boy.mp3"></audio>
-<p class="note">ولد مصري عنده حداشر سنة، متحمس وبيحلم، بيجرّي الكلام بحماس طفل، وفي نبرته أمل وفضول.</p>
+<p class="line">أنا لما أكبر هسافر اطاليه!</p>
+<p class="note">ولد مصري عنده حداشر سنة، صوت طفل حقيقي مش بالغ مرفوع، متحمس وبيحلم، بيجرّي الكلام بحماس طفل. بينطق اسم البلد «اطاليه» مش «إيطاليا».</p>
+<div class="foot">
+<span class="levels">−16.2 LUFS · −1.4 dBTP</span>
 <a class="dl" href="01-attia-boy.mp3" download>نزّل العينة</a>
-</div>
+</div></div>
 <div class="card">
 <div class="head"><div class="name">عطية (٢٦ سنة)</div><div class="voice">Achird</div></div>
 <audio controls preload="none" src="02-attia-26.mp3"></audio>
+<p class="line">خمستاشر سنة... ولسه العملة في إيدي.</p>
 <p class="note">شاب مصري عنده ستة وعشرين، صوته هادي وحزين، بيحكي ذكرياته ببطء كأنه بيعدّ سنين من بعيد.</p>
+<div class="foot">
+<span class="levels">−16.2 LUFS · −2.9 dBTP</span>
 <a class="dl" href="02-attia-26.mp3" download>نزّل العينة</a>
-</div>
+</div></div>
 <div class="card">
 <div class="head"><div class="name">رجب</div><div class="voice">Algenib</div></div>
 <audio controls preload="none" src="03-rajab.mp3"></audio>
-<p class="note">أب مصري في الخمسينات، صوت خشن ومبحوح من الشغل، بيتكلم بجدية وحسم من غير ما يعلّي صوته، نبرته فيها تعب وكرامة.</p>
+<p class="line">محدش يبيعك ولا يذلك عشان حلمك. سمعت؟</p>
+<p class="note">أب مصري في الخمسينات، فلاح شرقاوي، صوت خشن ومبحوح من الشغل، بيتكلم بجدية وحسم من غير ما يعلّي صوته، نبرته فيها تعب وكرامة وانكسار الفقر.</p>
+<div class="foot">
+<span class="levels">−15.9 LUFS · −3.0 dBTP</span>
 <a class="dl" href="03-rajab.mp3" download>نزّل العينة</a>
-</div>
+</div></div>
 <div class="card">
-<div class="head"><div class="name">تاجر البشر</div><div class="voice">Orus</div></div>
+<div class="head"><div class="name">تاجر البشر</div><div class="voice">Enceladus</div></div>
 <audio controls preload="none" src="04-trader.mp3"></audio>
-<p class="note">تاجر بشر، صوت واطي وبارد ومهدد، بيتكلم على راحته وبثقة اللي ماسك الورقة، سخرية تحت الكلام.</p>
+<p class="line">ستين ألف يورو يا حاج. في تلات أيام.</p>
+<p class="note">ليبي (طرابلس/بنغازي) مش مصري، زعيم عصابة ومهرّب بشر. صوت واطي وتقيل، بيتكلم على راحته بتهديد هادي وسخرية تحت الكلام، من غير صراخ ولا علو نبرة.</p>
+<div class="foot">
+<span class="levels">−16.0 LUFS · −2.7 dBTP</span>
 <a class="dl" href="04-trader.mp3" download>نزّل العينة</a>
-</div>
+</div></div>
 <div class="card">
 <div class="head"><div class="name">الوكيل</div><div class="voice">Charon</div></div>
 <audio controls preload="none" src="05-wakil.mp3"></audio>
-<p class="note">وكيل أراضي مصري، رسمي وبارد ومحايد، بيبلّغ قرار نهائي من غير أي تعاطف.</p>
+<p class="line">صاحب الأرض صبر عليك قبل كده. المرة دي قال الأرض تروح للي يدفع.</p>
+<p class="note">وكيل أراضي مصري بفصحى جافة رسمية، مش عامية. مثقف وبارد ومحايد، بيبلّغ قرار نهائي من غير أي تعاطف، نبرة رسمية مقصوصة.</p>
+<div class="foot">
+<span class="levels">−16.4 LUFS · −2.8 dBTP</span>
 <a class="dl" href="05-wakil.mp3" download>نزّل العينة</a>
-</div>
+</div></div>
 <div class="card">
 <div class="head"><div class="name">السوداني</div><div class="voice">Umbriel</div></div>
 <audio controls preload="none" src="06-sudani.mp3"></audio>
-<p class="note">راجل سوداني بيهمس نصيحة، صوته هادي ودايب، بيتكلم ببطء وحزن وخبرة، كأنه شايف النهاية قبل ما تحصل.</p>
+<p class="line">ما تدفعش بسرعة... كل ما تدفع، هيطلبوا أكتر.</p>
+<p class="note">راجل سوداني (لهجة خراطيم) مش مصري، بيهمس نصيحة، صوته هادي وتعبان، بيتكلم ببطء وحزن وخبرة، كأنه شايف النهاية قبل ما تحصل.</p>
+<div class="foot">
+<span class="levels">−16.4 LUFS · −1.8 dBTP</span>
 <a class="dl" href="06-sudani.mp3" download>نزّل العينة</a>
-</div>
+</div></div>
 <div class="card">
 <div class="head"><div class="name">الحاج شعبان</div><div class="voice">Iapetus</div></div>
 <audio controls preload="none" src="07-shaban.mp3"></audio>
-<p class="note">حاج مصري كبير في الستينات، مبتسم وواثق ومتفاخر، صوته دافي وواضح، لهجة بلدية فيها سخرية خفيفة.</p>
+<p class="line">اليورو غالي يا رجالة. واللي معاه يورو، كلمته بتمشي في البلد كلها.</p>
+<p class="note">حاج مصري في الستينات، مبتسم وواثق ومتفاخر، صوته دافي وواضح، لهجة بلدية فيها سخرية خفيفة. ينطق كل كلمة كاملة وواضحة من غير أي مقطع مبلوع.</p>
+<div class="foot">
+<span class="levels">−15.6 LUFS · −2.0 dBTP</span>
 <a class="dl" href="07-shaban.mp3" download>نزّل العينة</a>
-</div>
+</div></div>
 <footer><a href="../ep1/">مراجعة الـ٣٨ صفحة</a> · <a href="../../script/">السكريبت</a></footer>
 </main></body></html>
