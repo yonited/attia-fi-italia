@@ -37,7 +37,8 @@ h1,h2,h3,.kicker,.chip,.scenebar,.toc,.page-head,.panel-num,.who,.foot,.legend{f
 a{color:var(--accent); text-decoration:none; overflow-wrap:anywhere}
 a:active{opacity:.7}
 
-.hero{padding:26px 16px 18px; background:linear-gradient(180deg,var(--bg2),var(--bg)); border-bottom:1px solid var(--line)}
+.hero{display:flex; flex-direction:column; align-items:center; padding:26px 16px 18px; background:linear-gradient(180deg,var(--bg2),var(--bg)); border-bottom:1px solid var(--line)}
+.hero > *{width:100%; max-width:760px}
 .kicker{font-size:12.5px; letter-spacing:.02em; color:var(--accent); font-weight:600; margin-bottom:8px}
 .hero h1{font-size:34px; line-height:1.25; margin:0 0 4px; font-weight:700; letter-spacing:-.01em}
 .hero .sub{font-size:19px; margin:0 0 14px; color:var(--ink2)}
@@ -52,7 +53,7 @@ a:active{opacity:.7}
 .scenebar{position:sticky; top:0; z-index:30; background:color-mix(in srgb, var(--bg) 88%, transparent);
   -webkit-backdrop-filter:blur(12px); backdrop-filter:blur(12px); border-bottom:1px solid var(--line)}
 @supports not (background:color-mix(in srgb, red 50%, blue)){ .scenebar{background:var(--bg2)} }
-.scenebar-in{display:flex; align-items:center; gap:10px; padding:7px 12px; min-width:0}
+.scenebar-in{display:flex; align-items:center; gap:10px; padding:7px 12px; min-width:0; max-width:784px; margin:0 auto}
 .scenebar-title{font-size:12.5px; font-weight:600; color:var(--muted); white-space:nowrap; flex:0 0 auto}
 .scene-chips{display:flex; flex:1 1 0; min-width:0; gap:6px; overflow-x:auto; scrollbar-width:none; -webkit-overflow-scrolling:touch; padding-bottom:2px}
 .scene-chips::-webkit-scrollbar{display:none}
