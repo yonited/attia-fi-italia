@@ -50,7 +50,16 @@ a:active{opacity:.7}
 .note-inline{font-size:14.5px; line-height:1.7; color:var(--muted); margin:6px 0 0;
   border-inline-start:3px solid var(--line2); padding-inline-start:10px}
 
-.scenebar{position:sticky; top:0; z-index:30; background:color-mix(in srgb, var(--bg) 88%, transparent);
+.topbar{position:sticky; top:0; z-index:40}
+.review-banner{background:#f7e3bd; color:#5c3d0e; border-bottom:1px solid #e2c68e;
+  font-family:'IBM Plex Sans Arabic','Segoe UI',Tahoma,sans-serif; font-size:13px; line-height:1.65;
+  padding:8px 14px; text-align:center; letter-spacing:0}
+.review-banner b{color:#8a4b00; font-weight:700}
+@media (prefers-color-scheme: dark){
+  .review-banner{background:#3b2a12; color:#f2dcb4; border-bottom-color:#57401e}
+  .review-banner b{color:#ffcd8a}
+}
+.scenebar{position:relative; z-index:30; background:color-mix(in srgb, var(--bg) 88%, transparent);
   -webkit-backdrop-filter:blur(12px); backdrop-filter:blur(12px); border-bottom:1px solid var(--line)}
 @supports not (background:color-mix(in srgb, red 50%, blue)){ .scenebar{background:var(--bg2)} }
 .scenebar-in{display:flex; align-items:center; gap:10px; padding:7px 12px; min-width:0; max-width:784px; margin:0 auto}
@@ -105,9 +114,9 @@ td.num{white-space:nowrap; font-variant-numeric:tabular-nums; color:var(--muted)
 .lg-dlg{background:var(--dlg); border-color:var(--dlg-line)}
 .lg-cap{background:var(--cap); font-style:italic}
 
-section[id]{scroll-margin-top:72px}
+section[id]{scroll-margin-top:calc(var(--hdr, 118px) + 10px)}
 .page{background:var(--card); border:1px solid var(--line); border-radius:var(--radius);
-  padding:0 0 14px; margin:12px 0; scroll-margin-top:64px; overflow:hidden}
+  padding:0 0 14px; margin:12px 0; scroll-margin-top:calc(var(--hdr, 118px) + 10px); overflow:hidden}
 .page-head{display:flex; align-items:center; gap:9px; padding:11px 14px;
   background:var(--bg2); border-bottom:1px solid var(--line)}
 .page-num{font-size:15.5px; font-weight:700; color:var(--ink); letter-spacing:.01em}
@@ -160,6 +169,19 @@ section[id]{scroll-margin-top:72px}
 </head>
 <body>
 
+<div class="topbar">
+<div class="review-banner" role="status"><b>نسخة قيد المراجعة</b> — دي النسخة القديمة. النسخة النهائية من مراجعة السيناريو لسه بتتركب، والصفحة هتتحدّث.</div>
+<nav class="scenebar" aria-label="تنقل بين المشاهد"><div class="scenebar-in">
+<a class="scenebar-title" href="#top">عطية في إيطالية</a>
+<div class="scene-chips">
+<a class="s-chip" href="#p1"><b>م١</b> الزنزانة والفدية</a>
+<a class="s-chip" href="#p5"><b>م٢</b> صبح عادي في قرية عايشة على…</a>
+<a class="s-chip" href="#p12"><b>م٣</b> ليلة وداع حمادة</a>
+<a class="s-chip" href="#p19"><b>م٤</b> عم صابر، العملة، والحلم بي…</a>
+<a class="s-chip" href="#p25"><b>م٥</b> أول شرخ</a>
+<a class="s-chip" href="#p32"><b>م٦</b> السطح والوعد</a>
+<a class="s-chip" href="#p37"><b>م٧</b> الهوك</a>
+</div></div></nav></div>
 <header class="hero">
 <div class="kicker">سكريبت قراءة ومراجعة · مسودة غير منشورة</div>
 <h1>عطية في إيطالية</h1>
@@ -178,17 +200,6 @@ section[id]{scroll-margin-top:72px}
 </div>
 <p class="note-inline">للإشارة لأي تعديل: رقم الصفحة + رقم البانل + اسم المتكلم. مثال: «صفحة ١٢، بانل ٣، الحاج شعبان».</p>
 </header>
-<nav class="scenebar" aria-label="تنقل بين المشاهد"><div class="scenebar-in">
-<a class="scenebar-title" href="#top">عطية في إيطالية</a>
-<div class="scene-chips">
-<a class="s-chip" href="#p1"><b>م١</b> الزنزانة والفدية</a>
-<a class="s-chip" href="#p5"><b>م٢</b> صبح عادي في قرية عايشة على…</a>
-<a class="s-chip" href="#p12"><b>م٣</b> ليلة وداع حمادة</a>
-<a class="s-chip" href="#p19"><b>م٤</b> عم صابر، العملة، والحلم بي…</a>
-<a class="s-chip" href="#p25"><b>م٥</b> أول شرخ</a>
-<a class="s-chip" href="#p32"><b>م٦</b> السطح والوعد</a>
-<a class="s-chip" href="#p37"><b>م٧</b> الهوك</a>
-</div></div></nav>
 <main id="top">
 <section class="toc card"><h2 class="toc-h">محتويات الصفحة</h2><div class="toc-grid">
 <a href="#overview">نظرة عامة</a>
@@ -1264,4 +1275,8 @@ section[id]{scroll-margin-top:72px}
 <p class="lead"><span class="lead-k">الهوك الأخير</span> في ليبيا عطية عنده تلات أيام. وفي القرية أبوه بيحط إبهامه على ورقة بتسلم الأرض والحلم للحاج شعبان. «في ناس بتروح إيطالية... وفي ناس بتدفع عشان ترجع. إنت اخترت.» — <strong>الحلقة الجاية: أول نصبة.</strong></p></section>
 </main>
 <footer class="foot"><p>عطية في إيطالية — الحلقة ١ «الحلم بيزرع» · ٣٨ صفحة · مسودة للمراجعة</p><a href="#top" class="to-top">↑ أول الصفحة</a></footer>
+<script>
+(function(){function setH(){var t=document.querySelector('.topbar');if(!t)return;document.documentElement.style.setProperty('--hdr',Math.round(t.getBoundingClientRect().height)+'px');}
+setH();window.addEventListener('load',setH);window.addEventListener('resize',setH);})();
+</script>
 </body></html>
