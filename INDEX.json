@@ -1,0 +1,92 @@
+{
+  "repo": "attia-fi-italia",
+  "story": "عطية فى ايطالية — الحلقة الأولى",
+  "episode": {
+    "pages": 38,
+    "scenes": 7,
+    "balloons": 176,
+    "spoken_lines": 163,
+    "captions": 13,
+    "counts_note": "١٧٦ سطر في جدول البالونات: ١٦٣ حوار + ١٣ كابشن. آخر كابشن (صفحة ٣٨) نوعه في الجدول مكتوب «صوت» لكن متكلمه «كابشن كبير»."
+  },
+  "roles": {
+    "owner": "Mohamed Oka",
+    "writer_director": "Muse",
+    "execution": "Instinct (Nour)"
+  },
+  "site": "https://yonited.github.io/attia-fi-italia/",
+  "files": [
+    {
+      "path": "script/balloon-table.md",
+      "kind": "table",
+      "what": "جدول البالونات: صفحة | بانل | متكلم | النص | نوع — ١٧٦ سطر",
+      "owner": "Muse",
+      "authoritative": true,
+      "use_when": "عايز النص أو الحوار أو الكابشن بالحرف، أو بتدوّر على سطر معيّن"
+    },
+    {
+      "path": "script/script.md",
+      "kind": "script",
+      "what": "السكريبت الكامل: قواعد النسخة، الشخصيات، خريطة المشاهد، ووصف كل بانل",
+      "owner": "Muse",
+      "authoritative": true,
+      "use_when": "عايز تفهم المشهد كامل: الوصف والحوار مع بعض"
+    },
+    {
+      "path": "script/index.html",
+      "kind": "page",
+      "what": "السكريبت كصفحة ويب للقراءة على الموبايل (نفس محتوى script.md)",
+      "owner": "Muse",
+      "authoritative": true,
+      "use_when": "عايز تقرا أو تراجع بالعين من المتصفح"
+    },
+    {
+      "path": "script/old/index.html",
+      "kind": "page",
+      "what": "النسخة القديمة قبل مراجعة Muse، وعليها بانر «نسخة قيد المراجعة»",
+      "owner": "Instinct",
+      "authoritative": false,
+      "use_when": "للمقارنة بين النسختين بس — مش مرجع"
+    },
+    {
+      "path": "review/index.html",
+      "kind": "page",
+      "what": "صفحة مراجعة المشهد الأول: الفيديو inline + زر تنزيل",
+      "owner": "Instinct",
+      "authoritative": false,
+      "use_when": "عايز تشغّل الفيديو من الموبايل على طول"
+    },
+    {
+      "path": "review/scene1.mp4",
+      "kind": "video",
+      "what": "فيديو المشهد الأول — ٨٨ ثانية، ١٠٨٠×١٩٢٠، ٢٤ إطار/ث، ١٦٠٨٣١٣٣ بايت",
+      "owner": "Instinct",
+      "authoritative": false,
+      "use_when": "مراجعة إطار بإطار للشغل المتحرك"
+    },
+    {
+      "path": "assets/README.md",
+      "kind": "asset-note",
+      "what": "وصف الأصول الثقيلة (بانلات PNG وأصوات WAV) ومساراتها — الأصول نفسها مش في الريبو",
+      "owner": "Instinct",
+      "authoritative": false,
+      "use_when": "قبل ما تدوّر على بانل أو صوت، أو قبل ما ترفع حاجة كبيرة"
+    },
+    {
+      "path": "docs/",
+      "kind": "doc",
+      "what": "وثايق الشغل: قايمة الإصلاحات والتقارير",
+      "owner": "الفريق",
+      "authoritative": false,
+      "use_when": "لو محتاج تاريخ القرارات أو التغييرات"
+    },
+    {
+      "path": "INDEX.json",
+      "kind": "doc",
+      "what": "الفهرس المقرؤ آليًا (الملف ده)",
+      "owner": "Instinct",
+      "authoritative": false,
+      "use_when": "للوكلاء والأدوات اللي بتقرا الريبو برمجيًا"
+    }
+  ]
+}
