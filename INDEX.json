@@ -108,7 +108,7 @@
   {
    "path": "review/v4/",
    "kind": "page",
-   "what": "مراجعة الرسم الجديد (v4) بنص السكريبت v3: ٣٧ صفحة (ص١٥ ناقصة) + VOICE-TRACK.mp3 (١١:٢٧) + PAGE-TIMINGS.csv (بداية كل صفحة في المسار)",
+   "what": "مراجعة الرسم الجديد (v4) بنص السكريبت v3: ٣٨ صفحة + VOICE-TRACK.mp3 (١١:٢٧) + PAGE-TIMINGS.csv (بداية كل صفحة في المسار)",
    "owner": "Instinct",
    "authoritative": false,
    "use_when": "مراجعة الرسم مع المسار الصوتي صفحة بصفحة"
